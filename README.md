@@ -74,3 +74,7 @@ The shop deletes expired grants when it creates a new grant. It stores no order 
 - `shop.php` checks the catalogue and manages the download grants.
 - `views/` contains the PHP templates, cover illustrations and CSS.
 - `lib/` contains the two unmodified [Cicada files](https://github.com/grobmeier/cicada/tree/3a4ec8bc014c93a21acdd635629e5a9a6778f130/native) with their Apache licence and notice.
+
+## Licence
+
+The [Apache License 2.0](LICENSE) covers the entire demo, including the shop code, tests, cover artwork and three sample books. The bundled Cicada files retain their [licence](lib/LICENSE) and [notice](lib/NOTICE).
