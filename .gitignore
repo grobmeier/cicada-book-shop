@@ -1,0 +1,4 @@
+/grants/
+/books/
+/.env*
+.DS_Store
